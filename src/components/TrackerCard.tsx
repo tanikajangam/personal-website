@@ -1,8 +1,7 @@
 import Link from "next/link";
 import "../app/globals.css";
-import { Montserrat } from 'next/font/google';
+import { montserrat } from "@/fonts";
 
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
 
 interface BlogCardProps {
     title: string;

@@ -2,8 +2,7 @@ import { FaGithub, FaYoutube, FaExternalLinkAlt, FaTrophy } from 'react-icons/fa
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { Montserrat } from 'next/font/google';
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
+import { montserrat } from "@/fonts";
 
 interface ProjectCardProps {
     title: string;

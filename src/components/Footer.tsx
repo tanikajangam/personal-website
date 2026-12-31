@@ -1,11 +1,10 @@
 "use client";
 
-import { Montserrat } from 'next/font/google';
+import { montserrat } from "@/fonts";
 import "../app/globals.css";
 import SocialBar from './SocialBar';
 
 
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
 
 export default function Footer() {
     return (

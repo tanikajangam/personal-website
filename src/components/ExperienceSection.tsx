@@ -3,10 +3,9 @@
 import "../app/globals.css";
 import { useState, useEffect, useRef } from 'react';
 import { FaArrowRight } from 'react-icons/fa';
-import { Montserrat } from 'next/font/google';
+import { montserrat } from "@/fonts";
 import Link from 'next/link';
 
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
 
 interface Job {
     company: string;

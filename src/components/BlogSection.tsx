@@ -2,9 +2,8 @@
 import { useState, useEffect, useRef } from "react";
 import BlogCard from "./BlogCard";
 import "../app/globals.css";
-import { Montserrat } from "next/font/google";
+import { montserrat } from "@/fonts";
 
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "700"] });
 
 export default function BlogSection() {
     const [visibleSection, setVisibleSection] = useState(false);

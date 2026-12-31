@@ -1,14 +1,13 @@
 "use client";
 
 import Link from 'next/link';
-import { Montserrat } from 'next/font/google';
+import { montserrat } from "@/fonts";
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ProjectCard2 from '@/components/ProjectCard2';
 import "../globals.css";
 import { useState, useEffect, useRef } from 'react';
 
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
 
 export default function Portfolio() {
     const [visibleCards, setVisibleCards] = useState<{ [key: number]: boolean }>({});
