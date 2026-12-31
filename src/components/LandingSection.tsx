@@ -48,9 +48,9 @@ export default function LandingSection() {
                         and somehow ship anyway?
                     </p>
                     <p className="blurb md:mt-5 mt-0f ade-in-text delay-700">
-                        Recently, I worked as a software engineering intern at
+                        I worked as a software engineering intern at
                         <Link href="https://appian.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&utm_content=appian_head&utm_term=e_appian&gad_source=1&gad_campaignid=14123985985&gbraid=0AAAAAD_OX1zsXjvCBWkzox0I0DbeuRmdg&gclid=CjwKCAiA9aPKBhBhEiwAyz82J9RRDBqAV3h4g5p0-O8QLdnfA1817Br2Tw7i4Y2HDpni8EKxbVzQMBoCGFcQAvD_BwE" className="purple" target="_blank" rel="noopener noreferrer"> Appian</Link>,
-                        where I work on improving the semantic search capabilities of their proprietary chatbot.
+                        where I worked on improving the semantic search capabilities of their proprietary chatbot.
                     </p>
                 </div>
             </div>
