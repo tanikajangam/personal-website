@@ -21,7 +21,7 @@ export default function SocialBar() {
                 <a href="https://linkedin.com/in/tanikajangam" target="_blank" rel="noopener noreferrer">
                     <FaLinkedin className="text-[#7E7F81] hover:text-[#A36BC0] transition" size={30} />
                 </a>
-                <a href="mailto:tanika@example.com">
+                <a href="mailto:tanikajangam03@gmail.com">
                     <FaEnvelope className="text-[#7E7F81] hover:text-[#A36BC0] transition" size={30} />
                 </a>
                 <a href="https://github.com/tanikajangam" target="_blank" rel="noopener noreferrer">
