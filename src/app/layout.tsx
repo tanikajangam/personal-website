@@ -1,12 +1,5 @@
 import type { Metadata } from "next";
-// Import Open Sans from next/font/google
-import { Open_Sans } from "next/font/google";
-
-// Configure Open Sans with specific subsets and weights
-const openSans = Open_Sans({
-  subsets: ["latin"], // Define character subsets
-  weight: ["400", "600", "700"], // Specify font weights
-});
+import { openSans } from "@/fonts";
 
 const title = "Tanika Jangam, AI Engineer";
 const description =

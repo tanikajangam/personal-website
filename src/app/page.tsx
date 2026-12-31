@@ -17,8 +17,7 @@ import "./globals.css";
 import LayoutWrapper from './LayoutWrapper';
 
 
-import { Montserrat } from 'next/font/google';
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
+import { montserrat } from "@/fonts";
 
 export default function Home() {
   return (

@@ -3,10 +3,9 @@
 import { useState } from 'react';
 import { HiMenu, HiX } from 'react-icons/hi';
 import "../app/globals.css";
-import { Montserrat } from 'next/font/google';
+import { montserrat } from "@/fonts";
 import Link from 'next/link';
 
-const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '700'] });
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
