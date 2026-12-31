@@ -4,42 +4,28 @@ import { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import LoadingScreen from "@/components/LoadingScreen";
 
+// The page is always rendered, under the loading screen, so search engines and link previews can read it.
 export default function LayoutWrapper({
     children,
 }: {
     children: React.ReactNode;
 }) {
-    const [loading, setLoading] = useState(false);
-    const [delayedRender, setDelayedRender] = useState(true);
+    const [loading, setLoading] = useState(true);
     const pathname = usePathname();
 
     useEffect(() => {
         setLoading(true);
-        setDelayedRender(true);
 
-        // Ensure spinner shows for at least 1.5 seconds
-        const delayTimeout = setTimeout(() => {
-            setLoading(false);
-        }, 2400);
-
-        // Delay rendering the children until the loading animation fully fades out
-        const renderTimeout = setTimeout(() => {
-            setDelayedRender(false);
-        }, 2900);  // Matches the fade-out duration
-
-        return () => {
-            clearTimeout(delayTimeout);
-            clearTimeout(renderTimeout);
-        };
+        // Ensure the loading animation shows for at least 2.4 seconds
+        const timeout = setTimeout(() => setLoading(false), 2400);
+        return () => clearTimeout(timeout);
     }, [pathname]);
 
     return (
         <>
-            {loading || delayedRender ? (
-                <LoadingScreen loading={loading} />
-            ) : (
-                children
-            )}
+            <LoadingScreen loading={loading} />
+            {/* A new key when loading ends starts the page's entrance animations then, not under the loading screen */}
+            <div key={loading ? 'loading' : 'ready'}>{children}</div>
         </>
     );
 }
