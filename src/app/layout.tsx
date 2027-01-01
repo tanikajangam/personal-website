@@ -3,7 +3,7 @@ import { openSans } from "@/fonts";
 
 const title = "Tanika Jangam, AI Engineer";
 const description =
-  "Tanika Jangam is an AI engineer in New York City. See her projects, experience, certifications and resume.";
+  "Tanika Jangam is an AI Engineer at Locality in New York City. See her projects, experience, certifications and resume.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tanikajangam.com"),
@@ -19,6 +19,8 @@ const person = {
   name: "Tanika Jangam",
   url: "https://tanikajangam.com",
   jobTitle: "AI Engineer",
+  worksFor: { "@type": "Organization", name: "Locality", url: "https://www.locality.com/" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of Maryland" },
   sameAs: ["https://github.com/tanikajangam", "https://linkedin.com/in/tanikajangam"],
 };
 

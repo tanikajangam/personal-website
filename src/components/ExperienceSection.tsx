@@ -16,22 +16,29 @@ interface Job {
 const jobs: Job[] = [
 
     {
-        company: 'Appian',
-        title: 'Software Engineering Intern @ Appian',
+        company: 'Locality',
+        title: 'AI Engineer @ Locality',
         description: [
-            'Automated AWS resource deployment by developing Lambda functions for custom authorizers and pre- validation scripts, enhancing security and deployment efficiency using Python and CloudFormation',
-            'Provided technical support for client incidents hosted on AWS ECS, EKS, and CaaS, ensuring swift resolutions',
-            'Led weekly meetings to optimize GitHub CI / CD pipelines, resulting in a 10 % boost in deployment speeds'
+            'Built an OCR and GPT-4o pipeline in Python that crawls the FCC public files, parses and extracts structured political ad-rate records from 90,000+ broadcast-station PDFs, cutting a fully manual rate review from 2+ hours down to seconds',
+            'Designed a self-learning LLM extractor that generates and auto-validates a reusable parser for every new PDF format',
+            'Engineered Amazon deal management end to end in Spring Boot and TypeScript with a nightly sync from Amazon’s deal API, tested on 14,709 real deals and backed by about 560 automated tests',
+            'Traced a production outage across four ad feeds from failing daily Airflow jobs back to two root causes, a changed Databricks table and an Airflow version upgrade, then wrote a driver fix and verified it in a local test environment'
         ],
     },
-
+    {
+        company: 'Appian',
+        title: 'AI Intern - Agentic Chat Experience Team @ Appian',
+        description: [
+            'Built a custom MCP server for Claude Code that embeds historical Jira tickets and GitHub PRs in Pinecone to auto-draft fixes, accelerating codebase searches by 25% and winning 1st place out of 7 teams in Appian’s internal hackathon',
+            'Developed a prompt eval harness scoring relevance, accuracy, and hallucination, surfacing 30+ Bedrock edge cases'
+        ],
+    },
     {
         company: 'Vanguard',
-        title: 'Cloud Operations & Engineering Intern @ Vanguard',
+        title: 'Software Engineering Intern - Cloud Engineering Team @ Vanguard',
         description: [
-            'Automated AWS resource deployment by developing Lambda functions for custom authorizers and pre- validation scripts, enhancing security and deployment efficiency using Python and CloudFormation',
-            'Provided technical support for client incidents hosted on AWS ECS, EKS, and CaaS, ensuring swift resolutions',
-            'Led weekly meetings to optimize GitHub CI / CD pipelines, resulting in a 10 % boost in deployment speeds'
+            'Automated security-policy checks for 100+ Lambdas in Python, cutting compliance from 4+ hours to 8 minutes',
+            'Diagnosed a misconfigured Kubernetes autoscaler that scaled pods to zero'
         ],
     },
     {
@@ -63,7 +70,7 @@ const jobs: Job[] = [
 ];
 
 export default function ExperienceSection() {
-    const [selectedCompany, setSelectedCompany] = useState<string>('Vanguard');
+    const [selectedCompany, setSelectedCompany] = useState<string>('Locality');
     const [fadeOut, setFadeOut] = useState(false);
     const [fadeIn, setFadeIn] = useState(false);
     const [isVisible, setIsVisible] = useState(false);
@@ -139,7 +146,7 @@ export default function ExperienceSection() {
             <div className="grid grid-cols-1 md:grid-cols-12 lg:max-w-4xl md:max-w-2xl mx-auto ">
 
                 {/* Sidebar - Company List */}
-                <div className="col-span-2 flex flex-row md:flex-col justify-center md:justify-start relative md:border-0 border-b-2 md:mb-0 mb-6 md:border-0 border-[#575757]">
+                <div className="col-span-2 flex flex-row flex-wrap md:flex-nowrap md:flex-col justify-center md:justify-start relative md:border-0 border-b-2 md:mb-0 mb-6 md:border-0 border-[#575757]">
                     {jobs.map((job, index) => (
                         <div
                             key={job.company}
@@ -162,7 +169,7 @@ export default function ExperienceSection() {
                         }}
                     ></div>
 
-                    <div className="absolute md:block hidden h-[265px] z-0 w-1 bg-[#575757] top-1 left-0 right-0"></div>
+                    <div className="absolute md:block hidden h-[320px] z-0 w-1 bg-[#575757] top-1 left-0 right-0"></div>
                 </div>
                 {/* Job Description Section */}
                 <div
