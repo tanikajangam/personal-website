@@ -47,7 +47,7 @@ export default function ProjectSection() {
 
         {
             title: "fMRI-VR",
-            description: `fMRI-VR transforms brain scan data into an interactive 3D VR experience, giving medical professionals a deeper, more intuitive way to explore neural activity. By visualizing the brain in immersive space, we help doctors learn, teach, and analyze with greater clarity.`,
+            description: `Top 10 at HopHacks. Created a Unity VR viewer in C# that loads an fMRI scan as 3D volumes and plays brain activity. Implemented a React portal with Google OAuth and PostgreSQL, auto-organizing uploads into BIDS-compliant datasets.`,
             githubUrl: "https://github.com/tanikajangam/HopHacks2025",
             youtubeUrl: "",
             imageUrl: "/project-fmrivr.png",
