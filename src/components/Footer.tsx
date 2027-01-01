@@ -20,12 +20,12 @@ export default function Footer() {
             </h1>
             <h2 className="text-center text-md text-[#A7AECA]">
                 <a
-                    href="https://www.netlify.com"
+                    href="https://vercel.com"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-[#A36BC0] transition"
                 >
-                    Netlify
+                    Vercel
                 </a>
                 {' | '}
                 <a

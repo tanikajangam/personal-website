@@ -36,14 +36,16 @@ export default function ProjectCard({
                     <div className="flex justify-between items-center mb-6">
                         <h2 className="text-xl font-semibold text-[#c3c7cb]">{title}</h2>
                         <div className="flex space-x-4">
-                            <a
-                                href={youtubeUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-[#c084fc] hover:text-[#a855f7] transition"
-                            >
-                                <FaYoutube size={32} />
-                            </a>
+                            {youtubeUrl && (
+                                <a
+                                    href={youtubeUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-[#c084fc] hover:text-[#a855f7] transition"
+                                >
+                                    <FaYoutube size={32} />
+                                </a>
+                            )}
                             <a
                                 href={githubUrl}
                                 target="_blank"
