@@ -63,14 +63,16 @@ export default function ProjectCard2({
                 <div className="flex flex-row justify-between items-center mt-3 mb-4">
                     <h2 className={`text-2xl text-[#c3c7cb] ${montserrat.className}`}>{title}</h2>
                     <div className="flex space-x-4">
-                        <a
-                            href={youtubeUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-[#c084fc] hover:text-[#a855f7] transition"
-                        >
-                            <FaYoutube size={28} />
-                        </a>
+                        {youtubeUrl && (
+                            <a
+                                href={youtubeUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-[#c084fc] hover:text-[#a855f7] transition"
+                            >
+                                <FaYoutube size={28} />
+                            </a>
+                        )}
                         <a
                             href={githubUrl}
                             target="_blank"

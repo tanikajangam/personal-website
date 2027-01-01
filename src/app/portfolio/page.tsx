@@ -21,7 +21,7 @@ export default function Portfolio() {
         {
             title: "FMRI-VR",
             description: `Turning complex brain scan data into an immersive 3D experience.`,
-            githubUrl: "https://github.com/tanikajangam/personal-website",
+            githubUrl: "https://github.com/tanikajangam/HopHacks2025",
             youtubeUrl: "",
             imageUrl: "/project-fmrivr.png",
             websiteUrl: "https://hophacks2025-two.vercel.app/",
@@ -34,7 +34,7 @@ export default function Portfolio() {
             title: "This Website",
             description: `I know, a bit of inception here, but trust me, it's worth looking at how I made it!`,
             githubUrl: "https://github.com/tanikajangam/personal-website",
-            youtubeUrl: "https://www.youtube.com/watch?v=1sIYiyakO28",
+            youtubeUrl: "",
             imageUrl: "/my-website.png",
             websiteUrl: "https://www.tanikajangam.com",
             skills: ["TypeScript", "Next.js", "Vercel"],
@@ -47,7 +47,7 @@ export default function Portfolio() {
             githubUrl: "https://github.com/tanikajangam/notifly",
             youtubeUrl: "https://www.youtube.com/watch?v=-2hijdgaPiI",
             imageUrl: "/project-notifly.png",
-            websiteUrl: "https://www.tanikajangam.com",
+            websiteUrl: "",
             skills: ["React", "MongoDB", "Express.js"],
             year: "2021",
             isAwardWinner: true,
@@ -58,7 +58,7 @@ export default function Portfolio() {
             githubUrl: "https://github.com/tanikajangam/habittracker",
             youtubeUrl: "https://www.youtube.com/watch?v=VXwmXKu6QxA",
             imageUrl: "/project-habittracker.png",
-            websiteUrl: "https://www.tanikajangam.com",
+            websiteUrl: "",
             skills: ["Tensorflow", "Python", "ES6"],
             year: "2021",
         },
@@ -69,7 +69,7 @@ export default function Portfolio() {
             githubUrl: "https://github.com/tanikajangam/plantify",
             youtubeUrl: "https://www.youtube.com/watch?v=1sIYiyakO28",
             imageUrl: "/project-plantify.png",
-            websiteUrl: "https://www.tanikajangam.com",
+            websiteUrl: "",
             skills: ["PyTorch", "Flask", "Figma"],
             year: "2021",
         },
@@ -78,9 +78,9 @@ export default function Portfolio() {
             title: "KodaHacks",
             description: "A Hackathon Website that I made that turned out to be really cool. But never happened.",
             githubUrl: "https://github.com/tanikajangam/Hackathon-Website",
-            youtubeUrl: "https://www.youtube.com/watch?v=VXwmXKu6QxA",
+            youtubeUrl: "",
             imageUrl: "/project-kodahacks.png",
-            websiteUrl: "https://www.tanikajangam.com",
+            websiteUrl: "https://penguinwebsite.netlify.app/",
             skills: ["HTML/CSS", "SVG Animations", "Netlify"],
             year: "2021",
         },
@@ -88,7 +88,7 @@ export default function Portfolio() {
 
 
 
-    const tags = ["Won", "Next.js", "AWS", "MongoDB", "HTML/CSS", "Pytorch"];
+    const tags = ["Won", "Next.js", "MongoDB", "HTML/CSS", "PyTorch"];
 
     const groupedProjects = projects.reduce((acc, project) => {
         const year = project.year;
@@ -104,7 +104,7 @@ export default function Portfolio() {
             activeFilters.every(
                 (filter) =>
                     project.skills.includes(filter) ||
-                    (filter === "Winner" && project.isAwardWinner)
+                    (filter === "Won" && project.isAwardWinner)
             );
 
         const matchesSearch =
