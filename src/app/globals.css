@@ -155,3 +155,22 @@ button {
     transform: translateY(0);
   }
 }
+
+/* Contact links: a row under the footer, or a bar in the page margin where there is room for it */
+.social-row {
+  display: flex;
+}
+
+.social-bar {
+  display: none;
+}
+
+@media (min-width: 1400px) and (max-width: 1535px), (min-width: 1660px) {
+  .social-row {
+    display: none;
+  }
+
+  .social-bar {
+    display: flex;
+  }
+}

@@ -40,7 +40,7 @@ export default function CertificationSection() {
 
                 <div className="transition-transform duration-700 ease-out">
                     <Link
-                        href="/AWS Certified Solutions Certificate.pdf" target="_blank" rel="noopener noreferrer"
+                        href="https://www.credly.com/users/tanika-jangam" target="_blank" rel="noopener noreferrer"
                         passHref
                     >
                         <Image
@@ -85,7 +85,7 @@ export default function CertificationSection() {
 
                 <div className="transition-transform duration-700 ease-out">
                     <Link
-                        href="/AWS Certified Solutions Certificate.pdf" target="_blank" rel="noopener noreferrer"
+                        href="https://www.credly.com/users/tanika-jangam" target="_blank" rel="noopener noreferrer"
                         passHref
                     >
                         <Image
@@ -100,7 +100,7 @@ export default function CertificationSection() {
 
                 <div className="transition-transform duration-700 ease-out">
                     <Link
-                        href="/AWS Certified Solutions Certificate.pdf" target="_blank" rel="noopener noreferrer"
+                        href="https://www.credly.com/users/tanika-jangam" target="_blank" rel="noopener noreferrer"
                         passHref
                     >
                         <Image

@@ -3,10 +3,15 @@
 import { montserrat } from "@/fonts";
 import "../app/globals.css";
 import SocialBar from './SocialBar';
+import { useEffect, useState } from 'react';
 
 
 
 export default function Footer() {
+    // Set in the browser, so the year is right even when the page was built last year
+    const [year, setYear] = useState<number | null>(null);
+    useEffect(() => setYear(new Date().getFullYear()), []);
+
     return (
         <div className=" relative w-full">
 
@@ -43,7 +48,7 @@ export default function Footer() {
             </h2>
 
             <p className="text-center text-xs text-[#6C6E8C] text-gray-400 my-1">
-                Website made by Tanika Jangam | All rights reserved 2024
+                Website made by Tanika Jangam | All rights reserved {year}
             </p>
 
             < SocialBar />
