@@ -19,8 +19,8 @@ export default function Portfolio() {
     const projects = [
 
         {
-            title: "FMRI-VR",
-            description: `Turning complex brain scan data into an immersive 3D experience.`,
+            title: "fMRI-VR",
+            description: `Top 10 at HopHacks. Created a Unity VR viewer in C# that loads an fMRI scan as 3D volumes and plays brain activity.`,
             githubUrl: "https://github.com/tanikajangam/HopHacks2025",
             youtubeUrl: "",
             imageUrl: "/project-fmrivr.png",
