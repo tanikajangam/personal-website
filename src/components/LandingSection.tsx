@@ -51,7 +51,7 @@ export default function LandingSection() {
                         I&apos;m an AI Engineer at
                         <Link href="https://www.locality.com/" className="purple" target="_blank" rel="noopener noreferrer"> Locality</Link>.
                         Before that, I was an AI Intern at
-                        <Link href="https://appian.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&utm_content=appian_head&utm_term=e_appian&gad_source=1&gad_campaignid=14123985985&gbraid=0AAAAAD_OX1zsXjvCBWkzox0I0DbeuRmdg&gclid=CjwKCAiA9aPKBhBhEiwAyz82J9RRDBqAV3h4g5p0-O8QLdnfA1817Br2Tw7i4Y2HDpni8EKxbVzQMBoCGFcQAvD_BwE" className="purple" target="_blank" rel="noopener noreferrer"> Appian</Link>,
+                        <Link href="https://appian.com/" className="purple" target="_blank" rel="noopener noreferrer"> Appian</Link>,
                         where I built a custom MCP server for Claude Code.
                     </p>
                 </div>
